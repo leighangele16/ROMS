@@ -40,7 +40,7 @@
               min-height="300"
             >
               <h1 class="text-h3 font-weight-bold mb-4">
-                Welcome to ROTC Management System
+                Welcome to Reserve Officers Management System
               </h1>
               <p class="text-body-1 mb-6 max-width-800">
                 A comprehensive platform designed to digitize and streamline the
@@ -380,7 +380,7 @@
     <!-- Footer -->
     <v-footer class="bg-black text-center d-flex flex-column">
       <div class="text-white">
-        &copy; {{ new Date().getFullYear() }} ROTC Management System
+        &copy; {{ new Date().getFullYear() }} Reserve Officers Management System
       </div>
     </v-footer>
   </v-app>

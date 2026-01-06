@@ -27,7 +27,7 @@
     <v-container class="py-12">
       <v-row>
         <v-col cols="12" class="text-center mb-8">
-          <h2 class="text-h3 font-weight-bold">Welcome To ROTC Sys</h2>
+          <h2 class="text-h3 font-weight-bold">Welcome Reserve Officers Management System</h2>
           <div class="mx-auto mt-4" style="max-width: 100px">
             <v-divider thickness="3" color="black"></v-divider>
           </div>
@@ -38,9 +38,9 @@
           <v-img src="/bg1.jpg" height="auto" cover class="rounded-lg"></v-img>
         </v-col>
         <v-col cols="12" md="6">
-          <h3 class="text-h5 font-weight-bold mb-4">What is ROTC Sys?</h3>
+          <h3 class="text-h5 font-weight-bold mb-4">What is Reserve Officers Management System?</h3>
           <p class="text-body-1 mb-4 text-justify">
-            The ROTC Management System was conceptualized to digitize and
+            The Reserve Officers Management System was conceptualized to digitize and
             streamline the administrative and academic operations of the Reserve
             Officers' Training Corps (ROTC). Traditionally, managing cadet
             records, grades, schedules, and communications relied heavily on

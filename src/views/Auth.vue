@@ -7,11 +7,13 @@
             <v-card-text class="text-center">
               <v-img
                 src="logo1.png"
-                alt="ROTC Sys Logo"
+                alt="Reserve Officers Management System Logo"
                 max-width="150"
                 class="mx-auto mb-4 logo"
               />
-              <h1 class="font-weight-bold display-3">ROTC Sys</h1>
+              <h1 class="font-weight-bold display-3">
+                Reserve Officers Management System
+              </h1>
             </v-card-text>
 
             <v-card-title class="headline primary white--text text">
@@ -34,9 +36,11 @@
                 <v-text-field
                   v-if="!isLogin"
                   v-model="fullName"
-                  :rules="[rules.required]"
+                  :rules="[rules.required, rules.maxLength]"
                   label="Full Name"
                   prepend-icon="mdi-account"
+                  maxlength="25"
+                  counter="25"
                   required
                   color="primary"
                 />
@@ -47,6 +51,8 @@
                   :rules="[rules.required, rules.phone]"
                   label="Phone Number"
                   prepend-icon="mdi-phone"
+                  maxlength="11"
+                  counter="11"
                   required
                   color="primary"
                 />
@@ -193,6 +199,9 @@ export default {
       required: (v) => !!v || "This field is required",
       email: (v) => /.+@.+\..+/.test(v) || "E-mail must be valid",
       phone: (v) => /^\d+$/.test(v) || "Phone number must be numeric",
+      maxLength: (v) =>
+        (v ? v.length <= 25 : true) ||
+        "Full Name must be at most 25 characters",
 
       min: (v) => {
         if (v.length < 8) return "Password must be at least 8 characters";
@@ -346,7 +355,6 @@ h2 {
 .auth-container {
   max-width: 100%;
   max-height: 100%;
-  
 }
 
 .auth-card {
